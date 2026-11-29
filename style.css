@@ -1,0 +1,255 @@
+/* =================================
+   SUDHANGSU PORTFOLIO
+   Premium Black & Gold Theme
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --background: #080808;
+    --surface: #141414;
+    --gold: #D4AF37;
+    --white: #FFFFFF;
+    --gray: #AAAAAA;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--background);
+    color: var(--white);
+    line-height: 1.7;
+}
+
+/* Navigation */
+
+header {
+    width: 100%;
+    background: #101010;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #252525;
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: var(--white);
+    text-decoration: none;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: var(--gold);
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--white);
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+/* Hero Section */
+
+.hero {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+    background:
+        radial-gradient(
+            circle at center,
+            #252014 0%,
+            #101010 40%,
+            #080808 75%
+        );
+}
+
+.hero-content {
+    max-width: 850px;
+}
+
+.intro {
+    color: var(--gold);
+    letter-spacing: 4px;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 7vw, 75px);
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: var(--gold);
+}
+
+.hero h2 {
+    font-size: 25px;
+    color: #DDDDDD;
+    margin-bottom: 20px;
+}
+
+.hero-description {
+    color: var(--gray);
+    font-size: 17px;
+    margin-bottom: 35px;
+}
+
+/* Buttons */
+
+.btn {
+    display: inline-block;
+    background: var(--gold);
+    color: #080808;
+    padding: 13px 30px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #FFFFFF;
+    transform: translateY(-3px);
+}
+
+/* Common Sections */
+
+.section {
+    padding: 100px 8%;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 38px;
+    margin-bottom: 30px;
+}
+
+.section h2 span {
+    color: var(--gold);
+}
+
+.section > p {
+    max-width: 750px;
+    margin: auto;
+    color: var(--gray);
+    font-size: 17px;
+}
+
+/* Cards */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: 45px auto 0;
+}
+
+.card {
+    background: var(--surface);
+    padding: 35px 25px;
+    border: 1px solid #303030;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: var(--gold);
+}
+
+.card h3 {
+    color: var(--gold);
+    margin-bottom: 15px;
+    font-size: 21px;
+}
+
+.card p {
+    color: var(--gray);
+}
+
+/* Contact */
+
+#contact {
+    background: #101010;
+}
+
+#contact .btn {
+    margin-top: 25px;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 30px 15px;
+    background: #050505;
+    border-top: 1px solid #292929;
+    color: var(--gray);
+    font-size: 14px;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        min-height: 75vh;
+    }
+
+    .hero h2 {
+        font-size: 20px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 70px 6%;
+    }
+
+    .section h2 {
+        font-size: 30px;
+    }
+}
