@@ -253,3 +253,119 @@ footer {
         font-size: 30px;
     }
 }
+/* Professional Reveal Animations */
+
+.card,
+.section h2,
+.section > p {
+    opacity: 0;
+    transform: translateY(25px);
+    animation: reveal 0.8s ease forwards;
+}
+
+@keyframes reveal {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero-content {
+    animation: heroEntry 1s ease forwards;
+}
+
+@keyframes heroEntry {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.card:hover {
+    box-shadow: 0 10px 30px rgba(212, 175, 55, 0.12);
+}
+/* =================================
+   PREMIUM PROJECT SHOWCASE
+================================= */
+
+.project-card {
+    position: relative;
+    text-align: left;
+    padding: 35px;
+    background: linear-gradient(
+        145deg,
+        #191919,
+        #0d0d0d
+    );
+    border: 1px solid #383020;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.project-number {
+    display: inline-block;
+    color: #D4AF37;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.project-card h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.project-card p {
+    color: #AAAAAA;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.project-status {
+    display: inline-block;
+    color: #D4AF37;
+    font-size: 12px;
+    border: 1px solid #D4AF37;
+    padding: 5px 12px;
+    border-radius: 20px;
+}
+
+.project-link {
+    display: block;
+    margin-top: 20px;
+    color: #D4AF37;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.project-link:hover {
+    color: white;
+    transform: translateX(5px);
+}
+
+.project-card:hover {
+    border-color: #D4AF37;
+    box-shadow: 0 12px 35px rgba(212, 175, 55, 0.15);
+}
+/* Project Image Styling */
+
+.project-image {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 22px;
+    border: 1px solid #383020;
+    transition: transform 0.4s ease;
+}
+
+.project-card:hover .project-image {
+    transform: scale(1.03);
+}
