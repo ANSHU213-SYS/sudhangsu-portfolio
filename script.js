@@ -1,23 +1,18 @@
-// =================================
-// SUDHANGSU PORTFOLIO
-// JavaScript Functionality
-// =================================
+// Smooth scrolling for navigation links
 
-// Welcome message in browser console
-console.log("Welcome to Sudhangsu's Portfolio!");
+document.querySelectorAll('.nav-links a').forEach(link => {
 
-// Smooth navigation for internal links
-document.querySelectorAll('a[href^="#"]').forEach(link => {
+    link.addEventListener('click', function(event) {
 
-    link.addEventListener("click", function(event) {
-
-        const target = document.querySelector(this.getAttribute("href"));
+        const target = document.querySelector(
+            this.getAttribute('href')
+        );
 
         if (target) {
             event.preventDefault();
 
             target.scrollIntoView({
-                behavior: "smooth"
+                behavior: 'smooth'
             });
         }
 
@@ -25,30 +20,33 @@ document.querySelectorAll('a[href^="#"]').forEach(link => {
 
 });
 
-// Highlight navigation link while scrolling
-const sections = document.querySelectorAll("section");
-const navLinks = document.querySelectorAll(".nav-links a");
 
-window.addEventListener("scroll", () => {
+// Highlight active navigation link
 
-    let current = "";
+const sections = document.querySelectorAll('section');
+const navLinks = document.querySelectorAll('.nav-links a');
+
+window.addEventListener('scroll', () => {
+
+    let current = '';
 
     sections.forEach(section => {
 
-        const sectionTop = section.offsetTop - 120;
+        const sectionTop = section.offsetTop - 150;
 
         if (window.scrollY >= sectionTop) {
-            current = section.getAttribute("id");
+            current = section.getAttribute('id');
         }
 
     });
 
     navLinks.forEach(link => {
 
-        link.style.color =
-            link.getAttribute("href") === "#" + current
-            ? "#D4AF37"
-            : "#FFFFFF";
+        link.classList.remove('active');
+
+        if (link.getAttribute('href') === '#' + current) {
+            link.classList.add('active');
+        }
 
     });
 
